@@ -1,0 +1,10 @@
+
+module my-llbox 1.0;
+
+require {
+	type unconfined_t;
+	class cap2_userns checkpoint_restore;
+}
+
+#============= unconfined_t ==============
+allow unconfined_t self:cap2_userns checkpoint_restore;
